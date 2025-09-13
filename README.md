@@ -118,16 +118,17 @@ streamlit run main.py
 ### Project Documentation
 
 #### Screenshots
-![Upload Interface](screenshots\upload.jpg)
+![Upload](https://github.com/user-attachments/assets/dc6cd2c2-8534-422f-8dfd-16fe006d60d2)
+
 *The main interface where users can upload their images*
 
-![Pattern Detection](screenshots\traced_image.jpg)
+![Pattern Detection](https://github.com/user-attachments/assets/3619ad61-9a6e-4d30-b8d8-58bbb188ca72)
 *Example of pattern detection on a coffee stain image*
 
-![Image Generation](screenshots\generated_image.jpg)
+![Image Generation](https://github.com/user-attachments/assets/3cedc1ab-fe44-4a30-9014-fc9af90017ca)
 *AI-generated image with most closeness to the detected patterns*
 
-![Story Generation](screenshots\story.jpg)
+![Story Generation](https://github.com/user-attachments/assets/4631a203-ed77-444a-965d-61582c5cd1c5)
 *AI-generated story with conversation about the detected patterns*
 
 #### Project Workflow
@@ -159,7 +160,8 @@ graph TD
 ### Project Demo
 
 #### Video Demo
-[Watch the Demo](screenshots\Demo_Video.mp4)
+[Watch the Demo](https://drive.google.com/file/d/19OVuFp0QRVhqmT67CXcRRQcwCDgmzt7e/view?usp=sharing) : 
+…
 *See the Intrusive Thoughts Generator in action, transforming everyday patterns into extraordinary stories!*
 
 # Additional Demos
